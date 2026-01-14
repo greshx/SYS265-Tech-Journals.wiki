@@ -11,7 +11,7 @@ fw01-miller setup
 - net1 (WAN)
 
 2. Configure the Firewall:
-- Select option 2 to set up the WAN IP address. Pick 1 (WAN). Reply 'n' to configure interface via DHCP.
+- Boot VM, select option 2 to set up the WAN IP address. Pick 1 (WAN). Reply 'n' to configure interface via DHCP.
 - Enter your assigned IP address (mine is 10.0.17.119). Subnet bit count = 24.
 - Enter the WAN IPv4 upstream gateway address (10.0.17.2). It should be set as the default gateway.
 - Reply 'n' to configuring IPv6 address, enabling DHCP server on WAN, and reverting to HTTP as the WebConfigurator protocol.
@@ -32,7 +32,7 @@ wks01-miller setup
 -
 1. Add network adapter (net0) on your LAN segment.
 
-2. Open lursrmgr.msc > users > add new user. Create a new local admin user (miller.manly-loc). Set password never expires, and add it to the 'administrators' group.
+2. Boot VM, Open lursrmgr.msc > users > add new user. Create a new local admin user (miller.manly-loc). Set password never expires, and add it to the 'administrators' group.
 
 2. Rename the pc (wks01-miller) your PC will restart.
 
@@ -65,3 +65,26 @@ On wks01, open powershell. Make sure ping 10.0.5.2 and google.com both work.
 On fw01, select 8 to get a shell, and ping champlain.edu.
 
 ---
+ad01-miller setup
+-
+1. Add network adapter (net0) on your LAN segment.
+
+2. Boot VM, change password on startup.
+
+3. Set up the following configuration in sconfig:
+- Select option 2 for computer name, change computer name to ad01-miller, restart.
+- Select option 8 for network settings > network adapter index 1. Select 1 for set network adapter settings, and set a static ip address of 10.0.5.5, with a network mask of 255.255.255.0. Enter 10.0.5.2 for default gateway.
+- Select option 8 again > network adapter index 1, Select 2 for preferred DNS server, set as 10.0.5.2.
+
+Installing AD on the sever core
+-
+1. n ad01, in sconfig, select 15 to open a powershell CLI. Run the following commands:
+- Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+- Install-ADDSForest -DomainName miller.local
+
+2. When complete, you should be able to show that you are the Domain Admin account.
+<img width="220" height="89" alt="Screen Shot 2026-01-14 at 3 34 08 PM" src="https://github.com/user-attachments/assets/77022563-c705-4085-82d7-90cf014ff4a4" />
+
+---
+MGMT01-miller setup
+-
