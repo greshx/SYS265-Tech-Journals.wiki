@@ -145,6 +145,8 @@ Joining wks01 to domain
 
 Get-DnsServerResourceRecord -ZoneName 5.0.10.in-addr.arpa -ComputerName ad01-miller -RRType PTR - This command enumerates all PTR records.
 
+Remember to snapshot your VMs after completing the lab!
+
 ---
 
 Further Research
