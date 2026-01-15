@@ -50,13 +50,15 @@ fw01 GUI configuration
 
 2. Sign in using the admin login and password (admin, pfsense).
 
-3. Change the following settings, otherwise leave them as sefault:
+3. Change the following settings, otherwise leave them as default:
 <img width="405" height="404" alt="Screen Shot 2026-01-14 at 12 54 34 PM" src="https://github.com/user-attachments/assets/c1e760c8-a9fa-4672-a10b-b6a47c7279c7" />
 
 
 <img width="372" height="101" alt="Screen Shot 2026-01-14 at 12 57 47 PM" src="https://github.com/user-attachments/assets/7904a786-2231-4f9a-8e11-898ffe8de378" />
 
 <img width="407" height="132" alt="Screen Shot 2026-01-14 at 12 58 56 PM" src="https://github.com/user-attachments/assets/a124bf08-9231-48ab-8f45-09897ac8bead" />
+
+- Also set time zone to ETC.
 
 4. Test if things are working properly: (Things did not work for me first try, I had to restart both VMs)
 
@@ -73,8 +75,8 @@ ad01-miller setup
 
 3. Set up the following configuration in sconfig:
 - Select option 2 for computer name, change computer name to ad01-miller, restart.
-- Select option 8 for network settings > network adapter index 1. Select 1 for set network adapter settings, and set a static ip address of 10.0.5.5, with a network mask of 255.255.255.0. Enter 10.0.5.2 for default gateway.
-- Select option 8 again > network adapter index 1, Select 2 for preferred DNS server, set as 10.0.5.2.
+- Select option 8 for network settings > network adapter > set network adapter address > set a static ip address of 10.0.5.5 > network mask of 255.255.255.0 > 10.0.5.2 for default gateway.
+- Select option 8 again > network adapter > preferred DNS server > set as 10.0.5.2.
 
 Installing AD on the sever core
 -
@@ -86,5 +88,78 @@ Installing AD on the sever core
 <img width="220" height="89" alt="Screen Shot 2026-01-14 at 3 34 08 PM" src="https://github.com/user-attachments/assets/77022563-c705-4085-82d7-90cf014ff4a4" />
 
 ---
-MGMT01-miller setup
+mgmt01-miller setup
 -
+1. Add network adapter (net0) on your LAN segment.
+
+2. Boot VM, change password on startup.
+
+2. Open powershell and run sconfig, then set up the following configuration:
+- Select option 2 for computer name, change computer name to mgmt01-miller, restart.
+- After restart, open sconfig again and select option 5 for update setting > manual.
+- Select option 8 for network settings > network adapter > set network adapter address > set a static ip address of 10.0.5.10 > network mask of 255.255.255.0 > 10.0.5.2 for default gateway.
+- Select option 8 again > network adapter > preferred DNS server > **IMPORTANT:** set as 10.0.5.5 (ad01's IP).
+- Restart server, After restart, open sconfig.
+- Select 1 for change domain > join miller.local domain > specify authorized user as miller\administrator (whoami on ad01, make sure to **BACKSLASH**)
+- Restart again. After restart sign in as other user > miller\administrator. (Not the local adminstrator)
+- Open server manager > manage > add roles and features > features (select the same from below)
+<img width="247" height="196" alt="Screen Shot 2026-01-14 at 7 02 23 PM" src="https://github.com/user-attachments/assets/169d1c48-9449-4ef8-8dab-dd4a6fc14a25" />
+
+- After installing features, add ad01 to the list of managed servers.
+Right click on All Servers > Add Servers > type "ad" and click "find now" > double click ad01 > ok
+You should now see AD01 in *All Servers*.
+
+<img width="763" height="294" alt="Screen Shot 2026-01-14 at 7 08 41 PM" src="https://github.com/user-attachments/assets/4cd66ec4-8487-4994-afe3-60a0223ef1f9" />
+
+Domain Users
+-
+- Go to AD DS > Active Directory Users and Computers > miller.local > users > new > user
+- First name = miller.manly, user logon name = miller.manly. Password never expires. 
+- Go to AD DS > Active Directory Users and Computers > miller.local > users > new > user
+- First name = miller.manly-adm. User logon name = miller.manly-adm. Password never expires.
+- Right click miller.manly-adm > properties > Member of > Add to "Domain Admins".
+
+DNS
+-
+- Go to DNS > right click ad01 > DNS manager > new reverse lookup zone.
+- Keep defaults, fill in 10.0.5 for network ID.
+
+<img width="111" height="38" alt="Screen Shot 2026-01-14 at 7 35 59 PM" src="https://github.com/user-attachments/assets/dccbdb32-94d3-472d-8c00-1202b1f2d556" />
+
+- Forward lookup zones > add host > create an A record and associated PTR record for fw01-miller (IP address 10.0.5.2).
+- Reverse lookup zones > new PTR record. Create the following records (for mgmt01, ad01, and wks01):
+
+<img width="531" height="136" alt="Screen Shot 2026-01-14 at 7 44 52 PM" src="https://github.com/user-attachments/assets/8bef5fb4-3946-4361-863a-939f276c79d6" />
+
+- Log out of mgmt01 and log in as miller.manly-adm.
+
+Joining wks01 to domain
+-
+- On wks01-miller, control panel > network and internet >>> IPv4 properties > change preferred DNS server to 10.0.5.10.
+- Control panel > System and Security > System > Domain or Workgroup > "Change..." > Member of Domain: "miller.local".
+- Use your named domain user (miller.manly) to join the domain.
+- Restart
+- Check connectivity with pings of IPs and Hostnames.
+
+---
+
+Get-DnsServerResourceRecord -ZoneName 5.0.10.in-addr.arpa -ComputerName ad01-miller -RRType PTR - This command enumerates all PTR records.
+
+---
+
+Further Research
+-
+**Windows server core**
+- A Windows Server Core is a minimal installation of a Windows Server that does not include a graphical user interface like a desktop or Start menu. This means it is lighter, faster, and more secure because it runs fewer services and requires fewer updates. It is managed using the command line, PowerShell, or remote tools from another computer while still performing the same server roles without the visual interface.
+
+Source: https://learn.microsoft.com/en-us/windows-server/administration/server-core/what-is-server-core
+
+**Containerization**
+- Containerization is a way to package an application together with everything it needs to run, such as code, libraries, and settings, into a single container. The container runs the same way on any computer or server, which makes apps easier to move, deploy, and scale. Containers are lightweight and share the host system, so they start fast and use fewer resources than full virtual machines.
+
+Source: https://www.ibm.com/think/topics/containerization
+
+**sconfig**
+- sconfig is a simple text-based menu used to configure and manage Windows Server Core. It helps administrators set basic settings like network configuration, computer name, Windows updates, and remote management without a graphical interface. It makes managing Server Core easier by providing guided options instead of typing complex commands.
+
+Source: https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-sconfig
