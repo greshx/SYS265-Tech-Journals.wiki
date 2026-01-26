@@ -6,6 +6,10 @@ Requirements:
 - GW: FW’s LAN
 - Use your DNS
 ---
+First I needed to configure the firewall to use the right DNS server. 
+1. Open wks01, navigate to system > general setup > DNS server settings.
+2. Change DNS servers to 10.0.5.5, and hostname to ad01-miller.
+---
 I configured DHCP using pfsense.
 
 1. Open wks01, look up 10.0.5.2 to access the pfsense login screen. Log in.
