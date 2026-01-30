@@ -170,10 +170,10 @@ Capturing SNMP packets nmon01 > web01
 4. Check back on web01 to see the tcpdump session on web01 that shows the clear text community string.
 
 ---
-Further Research
--
-TCP Dump
--
+# Further Research
+
+### TCP Dump
+
 - tcpdump is a command-line tool used to capture and analyze network traffic flowing through your computer in real time.
 - It is commonly used to troubleshoot connectivity issues, monitor suspicious activity, and confirm whether services or ports are working correctly.
 - You must specify a network interface (like eth0 or ens18) so tcpdump knows where to listen for packets.
