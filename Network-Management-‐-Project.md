@@ -1,7 +1,7 @@
 # Network Management Project
-## Collaborators: Miller Manly, Elijah Gronlund, Jayden Falcone
+### Collaborators: Miller Manly, Elijah Gronlund, Jayden Falcone
 
-### Lab Scope
+## Lab Scope
 The goal for this project was to monitor a rocky linux server (nmon01) and a windows server 2022 (ad01) through another rocky linux server using openNMS. We chose openNMS because it is a highly capable open-source network monitoring platform known for its flexibility and wide range of monitoring features. 
 
 This assignment required independent learning and in-depth research since only the project requirements and deliverables were given, with no step-by-step implementation instructions.
