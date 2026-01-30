@@ -7,4 +7,15 @@ The goal for this project was to monitor a rocky linux server (nmon01) and a win
 This assignment required independent learning and in-depth research since only the project requirements and deliverables were given, with no step-by-step implementation instructions.
 
 ---
+# Miller
 Monitor ad01 and web01 through nmon01.
+
+---
+# Eli
+ex
+
+---
+# Jayden
+ex
+
+
