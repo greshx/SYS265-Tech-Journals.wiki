@@ -10,12 +10,4 @@ This assignment required independent learning and in-depth research since only t
 # Miller
 Monitor ad01 and web01 through nmon01 using openNMS.
 
----
-# Eli
-ex
-
----
-# Jayden
-ex
-
 
