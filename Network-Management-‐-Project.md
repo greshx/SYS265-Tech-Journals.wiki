@@ -10,6 +10,12 @@ This assignment required independent learning and in-depth research since only t
 
 ## Pre-Requisites
 - Make sure that all VMs are happy and there are no errors
+   - firewall
+   - ad server
+   - web server
+   - management server
+   - monitoring server
+   - workstation
 - Traffic flows through VMs with no errors
   - Can troubleshoot this with pings
 - Internet access - AD is working and DNS names are resolving
