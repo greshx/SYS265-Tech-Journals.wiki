@@ -174,9 +174,9 @@ sync
 
 ### Pros
 
-- Free and open-source - There are no licensing fees associated with OpenNMS, which makes it attractive for schools, labs, startups, or IT teams on a budget. You can also inspect or modify the source code if you want full control, and make 100% sure it is completely trustworthy software before you implement it.
-- Works well in mixed environments - OpenNMS can monitor Linux, Windows, virtual machines, and network hardware together, which is very useful if your infrastructure isn’t all one platform.
-- Scales very well - OpenNMS is built to handle hundreds or even thousands of servers and network devices, making it a solid choice as an organization grows.
+- **Free and open-source** - There are no licensing fees associated with OpenNMS, which makes it attractive for schools, labs, startups, or IT teams on a budget. You can also inspect or modify the source code if you want full control, and make 100% sure it is completely trustworthy software before you implement it.
+- **Works well in mixed environments** - OpenNMS can monitor Linux, Windows, virtual machines, and network hardware together, which is very useful if your infrastructure isn’t all one platform.
+- **Scales very well** - OpenNMS is built to handle hundreds or even thousands of servers and network devices, making it a solid choice as an organization grows.
 
 ### Cons
 
