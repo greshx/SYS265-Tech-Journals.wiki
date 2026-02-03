@@ -1,6 +1,6 @@
 SNMP Overview
 -
-**Disclaimer:** This part is copied from Savannah Ciak because I didn't take any notes during that class and these are really good notes I want to have on my own page whenever I'm looking back through my work for study purposes.
+**Disclaimer:** This part is copied from Savannah Ciak because I didn't take any notes during that class and she takes incredible notes. I just want to have on my own page whenever I'm looking back through my work for study purposes.
 
 (https://github.com/savannahc502/SavC-TechJournal-SYS265/wiki/Lab%3A-SNMP-Setup-for-Network-Management)
 
