@@ -174,15 +174,15 @@ sync
 
 ### Pros
 
-- Free and open-source
-- ex
-- ex
+- Free and open-source - There are no licensing fees associated with OpenNMS, which makes it attractive for schools, labs, startups, or IT teams on a budget. You can also inspect or modify the source code if you want full control, and make 100% sure it is completely trustworthy software before you implement it.
+- Works well in mixed environments - OpenNMS can monitor Linux, Windows, virtual machines, and network hardware together, which is very useful if your infrastructure isn’t all one platform.
+- Scales very well - OpenNMS is built to handle hundreds or even thousands of servers and network devices, making it a solid choice as an organization grows.
 
 ### Cons
 
-- User interface - The web UI works, but it isn't very modern or intuitive. It looks old, isn't very snappy, and we found even some basic tasks require lots of digging through menus that are quite confusing at times.
-- No out-of-the-box real time monitoring - OpenNMS doesn't do real time monitoring, instead it only checks it's nodes for alerts every 5 minutes, and this cannot be changed without extensive configuration. This can be annoying for testing or cause real issues if you need real time monitoring on your systems.
-- Limited support - The support for OpenNMS is pretty lacking. Their installation documentation is very good but their official documentation for configuring alerts and tests requires more extensive research. Outside documentation from other sources was much more helpful.
+- **User interface** - The web UI works, but it isn't very modern or intuitive. It looks old, isn't very snappy, and we found even some basic tasks require lots of digging through menus that are quite confusing at times.
+- **No out-of-the-box real time monitoring** - OpenNMS doesn't do real time monitoring, instead it only checks it's nodes for alerts every 5 minutes, and this cannot be changed without extensive configuration. This can be annoying for testing or cause real issues if you need real time monitoring on your systems.
+- **Limited support** - The support for OpenNMS is pretty lacking. Their installation documentation is very good but their official documentation for configuring alerts and tests requires more extensive research. Outside documentation from other sources was much more helpful.
 
 ---
 
