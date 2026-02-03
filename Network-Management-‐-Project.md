@@ -170,7 +170,7 @@ sync
 
 --- 
 
-## Pros / Cons
+## Pros / Cons of OpenNMS
 
 ### Pros
 
