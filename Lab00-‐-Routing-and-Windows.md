@@ -1,4 +1,4 @@
-The goal of this lab is to create the following infrastructure in VMs that will be used for the rest of this course:
+The goal of this lab is to create the following infrastructure on VMs that will be used for the rest of this course:
 
 <img width="340" height="510" alt="Screen Shot 2026-01-13 at 4 06 18 PM" src="https://github.com/user-attachments/assets/01652922-eb44-4a6c-9a40-f66c028d9ba9" />
 
