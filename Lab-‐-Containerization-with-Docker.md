@@ -111,6 +111,7 @@ sudo docker compose up -d
 sudo docker ps
 ~~~
 Navigate to your new site: http://docker01-miller:80
+
 Set it up!
 
 <img width="785" height="453" alt="Screen Shot 2026-02-10 at 12 32 20 AM" src="https://github.com/user-attachments/assets/f9583016-bd30-4688-811b-f79428c71a1a" />
