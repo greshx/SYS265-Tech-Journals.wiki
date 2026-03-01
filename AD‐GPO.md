@@ -66,7 +66,7 @@ Next, create a Share on MGMT01 named ‘Software’ and place Putty’s .msi in 
 ---
 ### GPO Creation
 - First, install the "Group Policy Management" feature on mgmt01-miller with server manager.
-- With the new feature on mgmt01-savannah, create a new GPO named ‘Deploy SW’ within the Software Deploy OU.
+- With the new feature on mgmt01-miller, create a new GPO named ‘Deploy SW’ within the Software Deploy OU.
 
 <img width="334" height="197" alt="Screen Shot 2026-03-01 at 2 21 01 PM" src="https://github.com/user-attachments/assets/b1dcfbd9-9580-4ab2-b861-3cd2443bf71b" />
 
