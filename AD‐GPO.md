@@ -1,6 +1,15 @@
 ## Overview
 AD (Active Directory) Group Policy & SW (Software) Deployment. Setup a GPO (Group Policy Object) and deploy Application.
 
+An Organizational Unit (OU) in Windows Active Directory is a way to organize users, computers, and other objects inside a domain. It lets administrators arrange policies in a clear, layered structure that’s easy to see and manage. OUs help control computer settings, user settings, and permissions for all devices and users within the domain.
+
+Active Directory Group Policies are rules that control what users and computers can do. They affect both user accounts and computer systems.
+- When a computer starts up, computer policies are read and applied.
+- When a user logs in, user-specific policies are applied.
+- **Computer policies** control system settings and behavior for the entire device, no matter who logs in.
+- **User policies** apply only to individual user accounts.
+- Group Policy Objects (GPOs) are applied in order: first the local policies on the computer, then domain-level GPOs, and then any GPOs linked to Organizational Units (OUs).
+
 ---
 ## Prepare an OU, user & workstation
 -  Set the AD stage to deploy a software package with the "Test OU" folder. Additionally, move the miller.manly user and wks01-miller to that new OU:
