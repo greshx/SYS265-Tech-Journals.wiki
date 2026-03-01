@@ -88,7 +88,6 @@ Next, create a Share on MGMT01 named ‘Software’ and place Putty’s .msi in 
 ---
 ## Creating, Deleting, and moving OU's on Windows Server via Powershell
 
----
 ### Creating an OU 
 
 - To create a new Organizational Unit, use `New-ADOrganizationalUnit`
