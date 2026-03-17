@@ -19,7 +19,7 @@ You can use the prompt given to you in the lab, but I found it useful to edit it
 
 ---
 ## Installing Playbooks
-To install your chosen playbooks on your system, I will assume you have used an AI engine in a browser outside of your system (e.g. on your  parent computers' browser). You can also use wks01 and use an AI engine inside your system to create your playbooks, in which case you can skip the first step of using pastebin since you can copy/paste directly from the browser to controller.
+To install the chosen playbooks on your system, I will assume you have used an AI engine in a browser outside of your system (e.g. on your  parent computers' browser). You can also use wks01 and use an AI engine inside your system to create your playbooks, in which case you can skip the first step of using pastebin since you can copy/paste directly from the browser to controller.
 
 1. Once you have created your playbooks. Navigate to https://pastebin.com, paste your playbook into it and click Create New Paste.
 <img width="787" height="786" alt="Screen Shot 2026-03-15 at 5 08 58 PM" src="https://github.com/user-attachments/assets/157039f9-d48b-4284-b9bc-8cb62d888acf" />
