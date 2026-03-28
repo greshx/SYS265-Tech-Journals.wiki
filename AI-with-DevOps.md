@@ -70,4 +70,4 @@ You may need to add `-k` to the end of these commands too.
 
 ---
 ## Verifying Playbooks
-This section will change depending on what your playbooks actually end up doing. The AI should tell you what to do to verify them if you added that part into the prompt.
+This section will change depending on what your playbooks actually end up doing. Generally, you should be able to verify everything straight from the command line on your ansible controller through `ansible...` commands.
