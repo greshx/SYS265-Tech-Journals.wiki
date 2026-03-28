@@ -1,4 +1,3 @@
----
 This goal of this lab is to install ansible on a controller and two subsystems, connect them to my network, and use them to set up automatic configurations/software deployments throughout the network. First, we configure the VM's with the usual muscle memory. We snapshot, disable root login, connect the systems to our network, change hostnames, and add sudo users. Next, we can start installing and configuring our ansible to complete the tasks in the lab.
 
 ---
