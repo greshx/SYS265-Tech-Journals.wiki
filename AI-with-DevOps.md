@@ -5,7 +5,7 @@ As reviewed in class, you will use AI to create your custom "Choose Your Own Adv
 Snapshot all the relevant VMs.
 
 Edit your inventory.txt file.
-Change whatever was in it so it looks like the following. We want to edit the file so it will follow along with the chatgpt prompt, and add some variables that will be useful later on.
+Change whatever was in it so it looks like the following. We want to edit the file so it will follow along with our prompt, and add some variables that will be useful later on.
 
 <img width="336" height="206" alt="Screen Shot 2026-03-16 at 1 32 38 PM" src="https://github.com/user-attachments/assets/80e7bf00-15ba-410c-b7fc-751ea7a36701" />
 
