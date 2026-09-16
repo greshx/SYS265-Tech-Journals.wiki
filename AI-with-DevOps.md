@@ -56,7 +56,7 @@ ansible-playbook -i inventory.txt admin.yml --check
 ansible-playbook -i inventory.txt hardening.yml --check
 ansible-playbook -i inventory.txt gpo.yml --check
 ~~~
-You should see each playbook testing relevant changes on your systems. You may need to add `-k` to the end of your commands if things did not work correctly. (e.g. `ansible-playbook -i inventory.txt admin.yml --check -k`)
+You should see each playbook testing relevant changes on your systems. You may need to add `-k` to the end of your commands and run them a second time if things did not work correctly on the windows machines. (e.g. `ansible-playbook -i inventory.txt admin.yml --check -k`)
 
 If there are no errors, move on to the next step, actually running the playbooks for real. 
 
