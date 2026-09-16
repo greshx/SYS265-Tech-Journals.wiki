@@ -1,4 +1,4 @@
-Simple lab for review over spring break: As reviewed in class, you will use AI to create your custom "Choose Your Own Adventure" learning exercise to explore and practice with Ansible. This learning methodology is rather effective, as you control various tech focuses and aspects. In this exercise, you will explore 3 topics from the course: System Administration, System Hardening, and AD DS GPO Hardening user and computer settings. 
+Simple lab for review over spring break: As reviewed in class, we will use AI to create your custom "Choose Your Own Adventure" learning exercise to explore and practice with Ansible. This learning methodology is rather effective, as we control various tech focuses and aspects. In this exercise, we will explore 3 topics from the course: System Administration, System Hardening, and AD DS GPO Hardening user and computer settings. 
 
 ---
 ## Initial Setup
