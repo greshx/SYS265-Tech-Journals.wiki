@@ -28,8 +28,6 @@ This repository covers my tech Journals created for my SYS265 course at Champlai
 ## Week 8: AD & GPOs
 [Lab: AD‐GPO](https://github.com/greshx/SYS265-Tech-Journals/wiki/Lab:-AD%E2%80%90GPO)
 
-[Lab: CAs & Certs](https://github.com/greshx/SYS265-Tech-Journals/wiki/Lab:-CAs-&-Certs)
-
 ## Week 9: CAs & Certs
 [Lab: CAs & Certs](https://github.com/greshx/SYS265-Tech-Journals/wiki/Lab:-CAs-&-Certs)
 
