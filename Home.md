@@ -13,17 +13,27 @@ This repository covers my tech Journals created for my SYS265 course at Champlai
 ## Week 4-5: Docker
 [Lab: Containerization with Docker](https://github.com/greshx/SYS265-Tech-Journals/wiki/Lab:-Containerization-with-Docker)
 
-[Docker Independent Build Project](https://github.com/greshx/Postgres-pgAdmin-Docker-Project)
+[Docker Compose Independent Build Project](https://github.com/greshx/Postgres-pgAdmin-Docker-Project)
 
 > Separate Repository
 
 ## Week 6: Git Deep Dive + Securing SSH
+[Part 1: Git and Linux SSH Script](https://github.com/greshx/SYS265-Tech-Journals/wiki/Part-1:-Git-and-Linux-SSH-Script)
+
+[Part 2: Git and Linux SSH Script](https://github.com/greshx/SYS265-Tech-Journals/wiki/Part-2:-Git-and-Linux-SSH-Script)
 
 ## Week 7: Ansible and Automation
+[Lab: Automation with Ansible](https://github.com/greshx/SYS265-Tech-Journals/wiki/Lab:-Automation-with-Ansible)
 
-## Week 8: AD and GPO
+## Week 8: AD & GPOs
+[Lab: AD‐GPO](https://github.com/greshx/SYS265-Tech-Journals/wiki/Lab:-AD%E2%80%90GPO)
 
-## Week 9: File Sharing
+[Lab: CAs & Certs](https://github.com/greshx/SYS265-Tech-Journals/wiki/Lab:-CAs-&-Certs)
+
+## Week 9: CAs & Certs
+[Lab: CAs & Certs](https://github.com/greshx/SYS265-Tech-Journals/wiki/Lab:-CAs-&-Certs)
+
+[Lab: AI with DevOps](https://github.com/greshx/SYS265-Tech-Journals/wiki/Lab:-AI-with-DevOps)
 
 ## Final Project
 
