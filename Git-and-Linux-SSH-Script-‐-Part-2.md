@@ -71,4 +71,4 @@ Then test the script by showing the passwordless ssh login of a new account you 
 
 <img width="435" height="410" alt="Screen Shot 2026-02-16 at 1 33 34 AM" src="https://github.com/user-attachments/assets/10283306-506e-4bbe-a130-b05a526a745e" />
 
-https://github.com/greshx/SYS265-Tech-Journals/blob/main/linux/centos7/secure-ssh.sh
+[secure-ssh.sh](https://github.com/greshx/SYS265-Tech-Journals/blob/main/linux/centos7/secure-ssh.sh)
