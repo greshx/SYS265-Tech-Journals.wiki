@@ -13,7 +13,7 @@ This repository covers my tech Journals created for my SYS265 course at Champlai
 ## Week 4-5: Docker
 [Lab: Containerization with Docker](https://github.com/greshx/SYS265-Tech-Journals/wiki/Lab:-Containerization-with-Docker)
 
-[Docker Independent Build Project]([https://github.com/greshx/Postgres-pgAdmin-Docker-Project)
+[Docker Independent Build Project](https://github.com/greshx/Postgres-pgAdmin-Docker-Project)
 
 > Separate Repository
 
