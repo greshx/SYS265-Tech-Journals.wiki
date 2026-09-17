@@ -7,11 +7,15 @@ This repository covers my tech Journals created for my SYS265 course at Champlai
 
 ## Week 2-3: Network Management
 [Lab: Network Management](https://github.com/greshx/SYS265-Tech-Journals/wiki/Network-Management-%E2%80%90-Lab)
+
 [Group Project: OpenNMS & Network Management](https://github.com/greshx/SYS265-Tech-Journals/wiki/Group-Project:-OpenNMS-&-Network-Management)
 
 ## Week 4-5: Docker
-[text](url)
-[text](url)
+[Lab: Containerization with Docker](https://github.com/greshx/SYS265-Tech-Journals/wiki/Lab:-Containerization-with-Docker)
+
+[Docker Independent Build Project]([https://github.com/greshx/Postgres-pgAdmin-Docker-Project)
+
+> Separate Repository
 
 ## Week 6: Git Deep Dive + Securing SSH
 
