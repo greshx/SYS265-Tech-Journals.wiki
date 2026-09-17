@@ -3,11 +3,11 @@
 This repository covers my tech Journals created for my SYS265 course at Champlain college.
 
 ## Week 1: Course Overview & Lap Prep
-[Lab00 ‐ Routing and Windows](https://github.com/greshx/SYS265-Tech-Journals/wiki/Lab00-%E2%80%90-Routing-and-Windows)
+[Lab00: Routing and Windows](https://github.com/greshx/SYS265-Tech-Journals/wiki/Lab00-%E2%80%90-Routing-and-Windows)
 
 ## Week 2-3: Network Management
-[Lab - Network Management](https://github.com/greshx/SYS265-Tech-Journals/wiki/Network-Management-%E2%80%90-Lab)
-
+[Lab: Network Management](https://github.com/greshx/SYS265-Tech-Journals/wiki/Network-Management-%E2%80%90-Lab)
+[Group Project: OpenNMS & Network Management](https://github.com/greshx/SYS265-Tech-Journals/wiki/Group-Project:-OpenNMS-&-Network-Management)
 
 ## Week 4-5: Docker
 [text](url)
